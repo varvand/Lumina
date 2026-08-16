@@ -1,0 +1,11 @@
+.DS_Store
+
+# Generated from project.yml by xcodegen — run `xcodegen generate` after cloning.
+*.xcodeproj/
+
+# Xcode
+DerivedData/
+build/
+xcuserdata/
+*.xcuserstate
+.swiftpm/
